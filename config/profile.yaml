@@ -11,7 +11,7 @@ profile:
       name: FaLinkedin
       package: react-icons/fa6
   - name: Résumé
-    url: /pdf/matthew-tamayo-resume.pdf
+    url: /pdf/Matthew Tamayo Resume.pdf
     icon:
       name: FaRegIdBadge
       package: react-icons/fa6

@@ -5,7 +5,7 @@ export const profile = {
   headline: `Aerospace Engineering Student | Systems & Aerodynamics`,
   email: `mtamayo2486@gmail.com`,
   location: `The Ohio State University`,
-  profileImage: `/REPOSITORY/images/profile.jpeg`,
+  profileImage: `/Vendillium/images/profile.jpeg`,
   links: [
     {
       name: `LinkedIn`,
@@ -14,7 +14,7 @@ export const profile = {
     },
     {
       name: `Résumé`,
-      url: `/REPOSITORY/pdf/matthew-tamayo-resume.pdf`,
+      url: `/Vendillium/pdf/Matthew Tamayo Resume.pdf`,
       icon: FaRegIdBadge
     }
   ],
